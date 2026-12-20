@@ -13,7 +13,7 @@ Tokat Gaziosmanpaşa Üniversitesi Zile Meslek Yüksekokulu **Bilgisayar Program
     <img src="https://img.shields.io/badge/KingMods_(Link)-huseyin--6060-849900?style=for-the-badge" alt="KingMods Link" />
   </a>
 </p>
-<sub><b>Hüseyin Yüce</b> — KingMods: kingmods.net/en/profile/huseyin-6060</sub>
+<sub><b>Hüseyin Yüce</b> — KingMods
 
 ---
 
