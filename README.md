@@ -1,18 +1,29 @@
 # Hi there 👋, I'm Hüseyin Yüce!
 
-### 💻 Computer Programmer | 🌐 IoT Expert | 🚜 FS25 Modding Specialist
+### 💻 Computer Programmer (Mezun) | 🌐 IoT & 3D Design | 🚜 FS25 Modding & Hayvancılık Ustalığı
 
 ---
 
 ### 👨‍💻 Hakkımda
-Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Programcılığı öğrencisiyim. Teknik becerilerimi **donanım, yazılım ve sistem bileşimi** olmak üzere üç ana kolda geliştiriyorum. Karmaşık sistemleri en verimli haline getirmek ve oyun dünyası için teknik modlar üretmek temel odak noktamdır.
+Tokat Gaziosmanpaşa Üniversitesi Zile Meslek Yüksekokulu **Bilgisayar Programcılığı mezunuyum** (2024–2026). Teknik becerilerimi **donanım, yazılım ve sistem bileşimi** olmak üzere üç ana kolda geliştiriyorum. Karmaşık sistemleri en verimli haline getirmek, oyun dünyası için teknik modlar üretmek ve 10 yılı aşkın çiftlik/hayvancılık ile kaynak-elektrik-yapı tecrübemi sahaya yansıtmak temel odak noktamdır.
+
+### 🔗 Profiller & Bağlantılar
+<p align="left">
+  <a href="https://github.com/huseyin6060">
+    <img src="https://img.shields.io/badge/GitHub_(Link)-huseyin6060-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Link" />
+  </a>
+  <a href="https://www.kingmods.net/en/profile/huseyin-6060">
+    <img src="https://img.shields.io/badge/KingMods_(Link)-huseyin--6060-849900?style=for-the-badge" alt="KingMods Link" />
+  </a>
+</p>
+<sub><b>Hüseyin Yüce</b> — GitHub: github.com/huseyin6060 | KingMods: kingmods.net/en/profile/huseyin-6060</sub>
 
 ---
 
 ### 🛡️ Lisanslı Projelerimiz (Team Projects)
-* **C# & Web Tabanlı Otomasyon Sistemi:** Ekibimizle birlikte geliştirdiğimiz, lisanslı ve tam kapsamlı yönetim yazılımı.
-    * **Teknolojiler:** C#, ASP.NET, MSSQL.
-    * **Durum:** GitHub'da Yayında!
+- **C# & Web Tabanlı Otomasyon Sistemi:** Ekibimizle birlikte geliştirdiğimiz, lisanslı ve tam kapsamlı yönetim yazılımı.
+  - **Teknolojiler:** C#, ASP.NET, MSSQL.
+  - **Durum:** GitHub'da Yayında!
 <p align="left">
   <a href="https://github.com/VabisBey52/GamaOto">
     <img src="https://img.shields.io/badge/Projeyi_İncele-GitHub-black?style=for-the-badge&logo=github" />
@@ -50,7 +61,7 @@ Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Programcılığı öğrencisiyim. 
   <br/>
   <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/ERKUNT_BAH%C3%87E.png" width="45%" alt="Erkunt Bahçe" />
   <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/NEWHOLLAND_NOSTALGE.png" width="44.8%" alt="New Holland Nostalge" />
-  <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/FS25_araç multimedyası _tuşlu.png" width="44.8%" alt="New Holland Nostalge" />
+  <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/FS25_ara%C3%A7%20multimedyas%C4%B1%20_tu%C5%9Flu.png" width="44.8%" alt="New Holland Nostalge" />
   <br/>
   <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/%C4%B0NEKIRKLARI_BUFALOLEB%C4%B0RL%C4%B0KTE_ENTEKRE.png" width="90%" alt="İnekırkları Bufalo Birlikte" />
   <br/>
@@ -70,25 +81,26 @@ Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Programcılığı öğrencisiyim. 
 
 ---
 
-### 🛠 Teknik Yetenek Envanteri
+### 🛠 Teknik Yetenek Envanteri (CV ile Uyumlu)
 
 #### 🏆 Üst Düzey & Uzmanlık (Expert)
-* **Ardiuno & Elektirik ve Elektironik:** İleri düzey devre tasarımı ve devre kodlama.
-* **Giants Editor:** FS25 için profesyonel convert, i3D düzenleme ve teknik modlama.
+- **Arduino & Elektrik-Elektronik / Saha Ustalığı:** İleri düzey devre tasarımı, kodlama, kaynak, temel elektrik ve yapı tecrübesi.
+- **Giants Editor & FS25 Modlama:** Profesyonel convert, i3D düzenleme ve teknik modlama.
+- **Hayvancılık & Çiftlik Yönetimi:** 10+ yıl büyükbaş/küçükbaş bakım ve saha yönetimi.
 
 #### 🥇 İleri Seviye (Advanced)
-* **Yazılım & Veri:** C#, SQL ve MSSQL ile kurumsal veri yönetimi.
-* **Sistem Mimarisi:** Windows sistem yönetimi ve ileri düzey optimizasyon.
+- **Yazılım & Veri:** C#, ASP.NET, SQL ve MSSQL ile kurumsal veri ve otomasyon yönetimi.
+- **Sistem Mimarisi & Teknik Servis:** 4 yıl donanım servisi, Windows sistem yönetimi ve optimizasyon.
 
 #### 🥈 Orta Seviye (Intermediate)
-* **Web Tasarım:** Modern HTML5 ve CSS3 arayüz geliştirme.
-* **3D Modelleme:** Blender ile oyun içi obje üretimi.
-* **Aspire (CNC):** Kullanımı, devre çizimi ve ahşap oyma uzmanlığı.
-* **IDE:** Visual Studio Code üzerinde profesyonel çalışma.
+- **Web Tasarım:** HTML5 ve CSS3 arayüz geliştirme.
+- **3D Modelleme:** Blender ile oyun içi obje üretimi.
+- **Aspire (CNC):** Kullanımı, devre çizimi ve ahşap oyma.
+- **IDE & Dil:** Visual Studio Code; İngilizce (`▰▰▰▱▱`).
 
 #### 🥉 Giriş Seviyesi (Beginner)
-* **Siber Güvenlik:** Kali Linux ile ağ testleri.
-* **Yazılım & Araçlar:** Raspberry Pi kullanımı ve temel kodlama.
+- **Siber Güvenlik:** Kali Linux ile ağ testleri.
+- **Donanım & Kartlar:** Raspberry Pi kullanımı ve temel kodlama.
 
 ---
 
