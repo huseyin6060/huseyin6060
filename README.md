@@ -65,12 +65,12 @@ Tokat Gaziosmanpaşa Üniversitesi Zile Meslek Yüksekokulu **Bilgisayar Program
 
 ### 📊 GitHub Özetim
 <p align="center">
-  <img width="100%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=huseyin6060&show_icons=true&theme=tokyonight&count_private=true" />
+  <img width="100%" src="https://github-stats-extended.vercel.app/api?username=huseyin6060&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub İstatistik Kartı" />
 </p>
 
 ---
 
-### 🛠 Teknik Yetenek Envanteri 
+### 🛠 Teknik Yetenek Envanteri (CV ile Uyumlu)
 
 #### 🏆 Üst Düzey & Uzmanlık (Expert)
 - **Arduino, Elektronik & Saha Ustalığı:** Devre tasarımı, kodlama, kaynak, temel elektrik ve yapı/ahır planlama tecrübesi.
