@@ -7,13 +7,7 @@
 ### 👨‍💻 Hakkımda
 Tokat Gaziosmanpaşa Üniversitesi Zile Meslek Yüksekokulu **Bilgisayar Programcılığı mezunuyum** (2024–2026). Teknik becerilerimi **donanım, yazılım ve sistem bileşimi** olmak üzere üç ana kolda geliştiriyorum. Karmaşık sistemleri en verimli haline getirmek, oyun dünyası için teknik modlar üretmek ve 10 yılı aşkın çiftlik/hayvancılık ile kaynak-elektrik-yapı tecrübemi sahaya yansıtmak temel odak noktamdır.
 
-### 🔗 Mod Profili
-<p align="left">
-  <a href="https://www.kingmods.net/en/profile/huseyin-6060">
-    <img src="https://img.shields.io/badge/KingMods_(Link)-huseyin--6060-849900?style=for-the-badge" alt="KingMods Link" />
-  </a>
-</p>
-<sub><b>Hüseyin Yüce</b> — KingMods
+[![KingMods](https://img.shields.io/badge/KingMods-huseyin--6060-849900?style=for-the-badge)](https://www.kingmods.net/en/profile/huseyin-6060)
 
 ---
 
