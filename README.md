@@ -110,7 +110,7 @@ Tokat Yeşilırmak MTAL (2020–2024, Bilgisayar Alanı) ve Tokat Gaziosmanpaşa
 ### 📫 İletişim
 
 <p align="left">
-<a href="mailto:huseyinyuce476@gmail.com">
+<a href="mailto:huseyinyuce778@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.kingmods.net/en/profile/huseyin-6060">
