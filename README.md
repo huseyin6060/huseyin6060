@@ -8,20 +8,13 @@
 Tokat Gaziosmanpaşa Üniversitesi Zile Meslek Yüksekokulu **Bilgisayar Programcılığı mezunuyum** (2024–2026). Teknik becerilerimi **donanım, yazılım ve sistem bileşimi** olmak üzere üç ana kolda geliştiriyorum. Karmaşık sistemleri en verimli haline getirmek, oyun dünyası için teknik modlar üretmek ve 10+ yıllık hayvancılık yönetimi ile kaynak, elektrik ve yapı ustalığını sahaya yansıtmak temel odak noktamdır.
 
 [![KingMods](https://img.shields.io/badge/KingMods-huseyin--6060-849900?style=for-the-badge)](https://www.kingmods.net/en/profile/huseyin-6060)
-[![GitHub](https://img.shields.io/badge/GitHub-huseyin6060-181717?style=for-the-badge&logo=github)](https://github.com/huseyin6060)
 
 ---
 
 ### 🛡️ Lisanslı Projelerimiz (Team Projects)
 - **C# & Web Tabanlı Otomasyon Sistemi (GamaOto):** Ekibimizle birlikte geliştirdiğimiz, tam kapsamlı yönetim ve otomasyon yazılımı.
   - **Teknolojiler:** C#, ASP.NET, MSSQL.
-  - **Durum:** GitHub'da Yayında!
-
-<p align="left">
-  <a href="https://github.com/VabisBey52/GamaOto">
-    <img src="https://img.shields.io/badge/Projeyi_İncele-GitHub-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+  - **Proje Linki:** [GamaOto GitHub Reposu](https://github.com/VabisBey52/GamaOto)
 
 ---
 
