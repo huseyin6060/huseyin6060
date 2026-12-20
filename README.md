@@ -70,7 +70,7 @@ Tokat Gaziosmanpaşa Üniversitesi Zile Meslek Yüksekokulu **Bilgisayar Program
 
 ---
 
-### 🛠 Teknik Yetenek Envanteri (CV ile Uyumlu)
+### 🛠 Teknik Yetenek Envanteri 
 
 #### 🏆 Üst Düzey & Uzmanlık (Expert)
 - **Arduino, Elektronik & Saha Ustalığı:** Devre tasarımı, kodlama, kaynak, temel elektrik ve yapı/ahır planlama tecrübesi.
