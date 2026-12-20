@@ -1,18 +1,21 @@
 # Hi there 👋, I'm Hüseyin Yüce!
 
-### 💻 Computer Programmer | 🌐 IoT Expert | 🚜 FS25 Modding Specialist
+### 💻 Automation & Arduino Workshop | 🚜 FS25 Modding Specialist | 🛠️ Field & Technical Background
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-huseyin6060-181717?style=for-the-badge&logo=github)](https://github.com/huseyin6060)
+[![KingMods Profile](https://img.shields.io/badge/KINGMODS-huseyin--6060-8ea312?style=for-the-badge)](https://www.kingmods.net/en/profile/huseyin-6060)
 
 ---
 
 ### 👨‍💻 Hakkımda
-Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Programcılığı öğrencisiyim. Teknik becerilerimi **donanım, yazılım ve sistem bileşimi** olmak üzere üç ana kolda geliştiriyorum. Karmaşık sistemleri en verimli haline getirmek ve oyun dünyası için teknik modlar üretmek temel odak noktamdır.
+Tokat Yeşilırmak MTAL (2020–2024, Bilgisayar Alanı) ve Tokat Gaziosmanpaşa Üniversitesi Zile MYO (2024–2026, Bilgisayar Programcılığı) mezunuyum; aktif iş arıyorum. En güçlü olduğum alanlar **otomasyon kurgusu**, evde kurulu atölyemde **Arduino devre/bağlantı tasarımı** ve **FS25 mod yapımıdır**. Bu altyapıyı **10 yıllık hayvan bakımı** ve **6 yıllık inşaat/elektrik/kaynak** tecrübesiyle birleştiriyorum.
 
 ---
 
 ### 🛡️ Lisanslı Projelerimiz (Team Projects)
-* **C# & Web Tabanlı Otomasyon Sistemi:** Ekibimizle birlikte geliştirdiğimiz, lisanslı ve tam kapsamlı yönetim yazılımı.
-    * **Teknolojiler:** C#, ASP.NET, MSSQL.
-    * **Durum:** GitHub'da Yayında!
+- **C# & Web Tabanlı Otomasyon Sistemi:** Ekibimizle birlikte geliştirdiğimiz, lisanslı ve tam kapsamlı yönetim yazılımı.
+  - **Teknolojiler:** C#, ASP.NET, MSSQL.
+  - **Durum:** GitHub'da Yayında!
 <p align="left">
   <a href="https://github.com/VabisBey52/GamaOto">
     <img src="https://img.shields.io/badge/Projeyi_İncele-GitHub-black?style=for-the-badge&logo=github" />
@@ -26,9 +29,9 @@ Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Programcılığı öğrencisiyim. 
   <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/3D_model.png" width="380" height="235" alt="3D Model Çalışmam" />
   <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/ardiuno.png" width="475" height="235" alt="Arduino Projem" />
   <br/>
-  <b>Ardiuno & Elektirik ve Elektironik ve Blender 3D Modelleme Çalışmalarım</b>
+  <b>Arduino, Elektronik &amp; Blender 3D Modelleme Çalışmalarım</b>
   <br/>
-  <i>Bilgisayarım bozulunca maalesef projelerim gittiği için, buraya online siteden oluşturduğum projelerimi ekledim.</i>
+  <i>Bilgisayarım bozulunca eski yerel dosyaların yerine güncel/yeniden oluşturulan çalışmaları ekledim.</i>
 </p>
 
 ---
@@ -50,7 +53,7 @@ Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Programcılığı öğrencisiyim. 
   <br/>
   <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/ERKUNT_BAH%C3%87E.png" width="45%" alt="Erkunt Bahçe" />
   <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/NEWHOLLAND_NOSTALGE.png" width="44.8%" alt="New Holland Nostalge" />
-  <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/FS25_araç multimedyası _tuşlu.png" width="44.8%" alt="New Holland Nostalge" />
+  <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/FS25_ara%C3%A7%20multimedyas%C4%B1%20_tu%C5%9Flu.png" width="44.8%" alt="FS25 Araç Multimedyası" />
   <br/>
   <img src="https://raw.githubusercontent.com/huseyin6060/resimler/main/%C4%B0NEKIRKLARI_BUFALOLEB%C4%B0RL%C4%B0KTE_ENTEKRE.png" width="90%" alt="İnekırkları Bufalo Birlikte" />
   <br/>
@@ -70,25 +73,20 @@ Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Programcılığı öğrencisiyim. 
 
 ---
 
-### 🛠 Teknik Yetenek Envanteri
+### 🛠 Teknik Yetenek Envanteri (Gerçekçi Seviye)
 
-#### 🏆 Üst Düzey & Uzmanlık (Expert)
-* **Ardiuno & Elektirik ve Elektironik:** İleri düzey devre tasarımı ve devre kodlama.
-* **Giants Editor:** FS25 için profesyonel convert, i3D düzenleme ve teknik modlama.
+#### 🏆 Ana Güç &amp; Uzmanlık
+- **Arduino Devre &amp; Ev Atölyesi:** Bağlantı ve devre kurulumunda güçlü; kodlama tarafında orta-iyi seviye.
+- **FS25 Modding (KINGMODS):** FS22 → FS25 convert, i3D/XML düzenleme ve eksik manda (buffalo) entegrasyonu.
 
-#### 🥇 İleri Seviye (Advanced)
-* **Yazılım & Veri:** C#, SQL ve MSSQL ile kurumsal veri yönetimi.
-* **Sistem Mimarisi:** Windows sistem yönetimi ve ileri düzey optimizasyon.
+#### 🥇 Orta Seviye &amp; Gelişen
+- **Yazılım &amp; Veri:** C#, ASP.NET, SQL ve MSSQL (ekip/lisanslı proje deneyimi).
+- **3D &amp; CAD/CAM:** Blender (ortaokuldan beri), Aspire (CNC), FreeCAD ve SolidWorks (kendi çabasıyla temel/gelişen).
+- **Saha &amp; Altyapı:** 10 yıl hayvan bakımı, 6 yıl inşaat/elektrik/kaynak, Windows sistem yönetimi.
 
-#### 🥈 Orta Seviye (Intermediate)
-* **Web Tasarım:** Modern HTML5 ve CSS3 arayüz geliştirme.
-* **3D Modelleme:** Blender ile oyun içi obje üretimi.
-* **Aspire (CNC):** Kullanımı, devre çizimi ve ahşap oyma uzmanlığı.
-* **IDE:** Visual Studio Code üzerinde profesyonel çalışma.
-
-#### 🥉 Giriş Seviyesi (Beginner)
-* **Siber Güvenlik:** Kali Linux ile ağ testleri.
-* **Yazılım & Araçlar:** Raspberry Pi kullanımı ve temel kodlama.
+#### 🥉 Temel / Eski Kayıtlar
+- **Siber Güvenlik:** Kali Linux ile temel ağ testleri (kendi çabası).
+- **Raspberry Pi:** Uzun zaman önce öğrenildi; aktif kullanılmadığı için pasif/eski seviye.
 
 ---
 
@@ -112,8 +110,11 @@ Tokat Gaziosmanpaşa Üniversitesi Bilgisayar Programcılığı öğrencisiyim. 
 ### 📫 İletişim
 
 <p align="left">
-<a href="mailto:huseyinyuce778@gmail.com">
+<a href="mailto:huseyinyuce476@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.kingmods.net/en/profile/huseyin-6060">
+  <img src="https://img.shields.io/badge/KINGMODS-8ea312?style=for-the-badge" />
 </a>
 </p>
 
